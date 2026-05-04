@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agzos Admin</string>
+    <string name="login_title">Agzos Admin</string>
+    <string name="login_subtitle">Painel de Controle</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="templates_title">Templates</string>
+    <string name="feature_flags_title">Feature Flags</string>
+    <string name="versions_title">Versões</string>
+    <string name="notifications_title">Notificações</string>
+    <string name="links_title">Links Úteis</string>
+    <string name="logout">Sair</string>
+</resources>
